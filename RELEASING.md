@@ -4,16 +4,16 @@
 
 ## 1. 打包并自测
 
-- PyInstaller 用 `--onefile --windowed`，依赖全部打进单文件
-- 在**没装 Python** 的机器（或干净虚拟机）里双击跑一遍，确认不缺 DLL、不闪退
+- PyInstaller 用 `--onedir --windowed`（当前实际模式：exe + `_internal` 依赖目录）；整个产物目录压成 zip 即绿色版
+- 在**没装 Python** 的机器（或干净虚拟机）里解压后双击 exe 跑一遍，确认不缺 DLL、不闪退
 
 ## 2. 算 SHA256 与体积
 
 PowerShell：
 
 ```powershell
-Get-FileHash .\GoldOilMonitor-1.0.0-win64.exe -Algorithm SHA256
-(Get-Item .\GoldOilMonitor-1.0.0-win64.exe).Length / 1MB
+Get-FileHash .\GoldOilMonitor-1.0.0-win64.zip -Algorithm SHA256
+(Get-Item .\GoldOilMonitor-1.0.0-win64.zip).Length / 1MB
 ```
 
 记下哈希和 MB 数，写进 Release 正文。
@@ -35,13 +35,13 @@ git push
 1. **Choose a tag**：输入新 tag，如 `gold-oil-monitor-v1.0.0` → Create new tag
 2. **Release title**：`金价油价查询 v1.0.0`
 3. **正文**：复制 [templates/release-body.md](templates/release-body.md) 填好
-4. **附件**：把 exe 拖进 "Attach binaries" 区域，等上传完成
+4. **附件**：把打包好的 zip 拖进 "Attach binaries" 区域，等上传完成
 5. 测试版勾选 **Set as a pre-release**；正式版直接 **Publish release**
 
 发布后复制附件链接，形如：
 
 ```text
-https://github.com/accaller/accaller-tools/releases/download/gold-oil-monitor-v1.0.0/GoldOilMonitor-1.0.0-win64.exe
+https://github.com/accaller/Tools/releases/download/gold-oil-monitor-v1.0.0/GoldOilMonitor-1.0.0-win64.zip
 ```
 
 ## 5. 回填索引
@@ -51,9 +51,9 @@ https://github.com/accaller/accaller-tools/releases/download/gold-oil-monitor-v1
 
 ```ts
 {
-  label: '下载 exe 程序包',
-  url: 'https://github.com/accaller/accaller-tools/releases/download/gold-oil-monitor-v1.0.0/GoldOilMonitor-1.0.0-win64.exe',
-  size: '51 MB',
+  label: '下载程序包（绿色版 zip · 免安装）',
+  url: 'https://github.com/accaller/Tools/releases/download/gold-oil-monitor-v1.0.0/GoldOilMonitor-1.0.0-win64.zip',
+  size: '50 MB',
   external: true,
 }
 ```
