@@ -4,20 +4,20 @@
 
 ## 工具索引
 
-| 工具 | 最新版本 | 平台 | 下载 |
-|---|---|---|---|
+| 工具     | 最新版本        | 平台          | 下载  |
+| ------ | ----------- | ----------- | --- |
 | 金价油价查询 | v1.0.0（待发布） | Windows x64 | 待发布 |
 
 发新版时同步更新这张表。
 
 ## 命名规则
 
-| 项 | 格式 | 示例 |
-|---|---|---|
-| Tag | `<slug>-vX.Y.Z`（slug 小写 ASCII，全局唯一） | `gold-oil-monitor-v1.0.0` |
-| Release 标题 | `中文名 vX.Y.Z` | `金价油价查询 v1.0.0` |
-| 附件 | `英文名-版本-win64.exe`（无空格） | `GoldOilMonitor-1.0.0-win64.exe` |
-| 测试版 | 勾选 **Pre-release** | `gold-oil-monitor-v1.1.0-rc1` |
+| 项          | 格式                                  | 示例                               |
+| ---------- | ----------------------------------- | -------------------------------- |
+| Tag        | `<slug>-vX.Y.Z`（slug 小写 ASCII，全局唯一） | `gold-oil-monitor-v1.0.0`        |
+| Release 标题 | `中文名 vX.Y.Z`                        | `金价油价查询 v1.0.0`                  |
+| 附件         | `英文名-版本-win64.exe`（无空格）             | `GoldOilMonitor-1.0.0-win64.exe` |
+| 测试版        | 勾选 **Pre-release**                  | `gold-oil-monitor-v1.1.0-rc1`    |
 
 ## 下载地址
 
@@ -30,3 +30,4 @@ https://github.com/accaller/accaller-tools/releases/download/<tag>/<文件名>
 ## 发布流程
 
 见 [RELEASING.md](RELEASING.md)，正文模板见 [templates/release-body.md](templates/release-body.md)。
+
