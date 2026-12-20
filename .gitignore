@@ -1,0 +1,23 @@
+# 编译产物与二进制不进仓库，统一放 Releases
+*.exe
+*.msi
+*.dll
+*.pyd
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+
+# Node
+node_modules/
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
